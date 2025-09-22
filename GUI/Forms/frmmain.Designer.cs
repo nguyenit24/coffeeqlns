@@ -39,12 +39,10 @@
             this.pnlLeft = new Guna.UI2.WinForms.Guna2GradientPanel();
             this.pnlMenu = new Guna.UI2.WinForms.Guna2GradientPanel();
             this.btnLogout = new Guna.UI2.WinForms.Guna2Button();
-            this.btnInventory = new Guna.UI2.WinForms.Guna2Button();
             this.btnluong = new Guna.UI2.WinForms.Guna2Button();
-            this.btnEmployees = new Guna.UI2.WinForms.Guna2Button();
+            this.btnChamcong = new Guna.UI2.WinForms.Guna2Button();
             this.btnCaLamForm = new Guna.UI2.WinForms.Guna2Button();
             this.btnEmployee = new Guna.UI2.WinForms.Guna2Button();
-            this.btnDashboard = new Guna.UI2.WinForms.Guna2Button();
             this.pnlLogo = new Guna.UI2.WinForms.Guna2GradientPanel();
             this.lblShopName = new Guna.UI2.WinForms.Guna2HtmlLabel();
             this.picLogo = new Guna.UI2.WinForms.Guna2PictureBox();
@@ -180,12 +178,10 @@
             this.pnlMenu.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(139)))), ((int)(((byte)(104)))), ((int)(((byte)(72)))));
             this.pnlMenu.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(120)))), ((int)(((byte)(90)))), ((int)(((byte)(60)))));
             this.pnlMenu.Controls.Add(this.btnLogout);
-            this.pnlMenu.Controls.Add(this.btnInventory);
             this.pnlMenu.Controls.Add(this.btnluong);
-            this.pnlMenu.Controls.Add(this.btnEmployees);
+            this.pnlMenu.Controls.Add(this.btnChamcong);
             this.pnlMenu.Controls.Add(this.btnCaLamForm);
             this.pnlMenu.Controls.Add(this.btnEmployee);
-            this.pnlMenu.Controls.Add(this.btnDashboard);
             this.pnlMenu.Dock = System.Windows.Forms.DockStyle.Fill;
             this.pnlMenu.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(139)))), ((int)(((byte)(104)))), ((int)(((byte)(72)))));
             this.pnlMenu.FillColor2 = System.Drawing.Color.FromArgb(((int)(((byte)(160)))), ((int)(((byte)(125)))), ((int)(((byte)(93)))));
@@ -220,30 +216,6 @@
             this.btnLogout.TextOffset = new System.Drawing.Point(15, 0);
             this.btnLogout.Click += new System.EventHandler(this.btnLogout_Click);
             // 
-            // btnInventory
-            // 
-            this.btnInventory.BackColor = System.Drawing.Color.Transparent;
-            this.btnInventory.BorderRadius = 10;
-            this.btnInventory.DisabledState.BorderColor = System.Drawing.Color.DarkGray;
-            this.btnInventory.DisabledState.CustomBorderColor = System.Drawing.Color.DarkGray;
-            this.btnInventory.DisabledState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(169)))), ((int)(((byte)(169)))), ((int)(((byte)(169)))));
-            this.btnInventory.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(141)))), ((int)(((byte)(141)))), ((int)(((byte)(141)))));
-            this.btnInventory.Dock = System.Windows.Forms.DockStyle.Top;
-            this.btnInventory.FillColor = System.Drawing.Color.Transparent;
-            this.btnInventory.Font = new System.Drawing.Font("Segoe UI Semibold", 11.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnInventory.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(245)))), ((int)(((byte)(245)))), ((int)(((byte)(245)))));
-            this.btnInventory.ImageAlign = System.Windows.Forms.HorizontalAlignment.Left;
-            this.btnInventory.ImageOffset = new System.Drawing.Point(15, 0);
-            this.btnInventory.ImageSize = new System.Drawing.Size(24, 24);
-            this.btnInventory.Location = new System.Drawing.Point(10, 275);
-            this.btnInventory.Name = "btnInventory";
-            this.btnInventory.Padding = new System.Windows.Forms.Padding(10, 0, 0, 0);
-            this.btnInventory.Size = new System.Drawing.Size(260, 55);
-            this.btnInventory.TabIndex = 5;
-            this.btnInventory.Text = "Báo cáo";
-            this.btnInventory.TextAlign = System.Windows.Forms.HorizontalAlignment.Left;
-            this.btnInventory.TextOffset = new System.Drawing.Point(15, 0);
-            // 
             // btnluong
             // 
             this.btnluong.BackColor = System.Drawing.Color.Transparent;
@@ -259,7 +231,7 @@
             this.btnluong.ImageAlign = System.Windows.Forms.HorizontalAlignment.Left;
             this.btnluong.ImageOffset = new System.Drawing.Point(15, 0);
             this.btnluong.ImageSize = new System.Drawing.Size(24, 24);
-            this.btnluong.Location = new System.Drawing.Point(10, 220);
+            this.btnluong.Location = new System.Drawing.Point(10, 165);
             this.btnluong.Name = "btnluong";
             this.btnluong.Padding = new System.Windows.Forms.Padding(10, 0, 0, 0);
             this.btnluong.Size = new System.Drawing.Size(260, 55);
@@ -269,30 +241,30 @@
             this.btnluong.TextOffset = new System.Drawing.Point(15, 0);
             this.btnluong.Click += new System.EventHandler(this.btnluong_Click);
             // 
-            // btnEmployees
+            // btnChamcong
             // 
-            this.btnEmployees.BackColor = System.Drawing.Color.Transparent;
-            this.btnEmployees.BorderRadius = 10;
-            this.btnEmployees.DisabledState.BorderColor = System.Drawing.Color.DarkGray;
-            this.btnEmployees.DisabledState.CustomBorderColor = System.Drawing.Color.DarkGray;
-            this.btnEmployees.DisabledState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(169)))), ((int)(((byte)(169)))), ((int)(((byte)(169)))));
-            this.btnEmployees.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(141)))), ((int)(((byte)(141)))), ((int)(((byte)(141)))));
-            this.btnEmployees.Dock = System.Windows.Forms.DockStyle.Top;
-            this.btnEmployees.FillColor = System.Drawing.Color.Transparent;
-            this.btnEmployees.Font = new System.Drawing.Font("Segoe UI Semibold", 11.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnEmployees.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(245)))), ((int)(((byte)(245)))), ((int)(((byte)(245)))));
-            this.btnEmployees.ImageAlign = System.Windows.Forms.HorizontalAlignment.Left;
-            this.btnEmployees.ImageOffset = new System.Drawing.Point(15, 0);
-            this.btnEmployees.ImageSize = new System.Drawing.Size(24, 24);
-            this.btnEmployees.Location = new System.Drawing.Point(10, 165);
-            this.btnEmployees.Name = "btnEmployees";
-            this.btnEmployees.Padding = new System.Windows.Forms.Padding(10, 0, 0, 0);
-            this.btnEmployees.Size = new System.Drawing.Size(260, 55);
-            this.btnEmployees.TabIndex = 3;
-            this.btnEmployees.Text = "Chấm công";
-            this.btnEmployees.TextAlign = System.Windows.Forms.HorizontalAlignment.Left;
-            this.btnEmployees.TextOffset = new System.Drawing.Point(15, 0);
-            this.btnEmployees.Click += new System.EventHandler(this.btnEmployees_Click);
+            this.btnChamcong.BackColor = System.Drawing.Color.Transparent;
+            this.btnChamcong.BorderRadius = 10;
+            this.btnChamcong.DisabledState.BorderColor = System.Drawing.Color.DarkGray;
+            this.btnChamcong.DisabledState.CustomBorderColor = System.Drawing.Color.DarkGray;
+            this.btnChamcong.DisabledState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(169)))), ((int)(((byte)(169)))), ((int)(((byte)(169)))));
+            this.btnChamcong.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(141)))), ((int)(((byte)(141)))), ((int)(((byte)(141)))));
+            this.btnChamcong.Dock = System.Windows.Forms.DockStyle.Top;
+            this.btnChamcong.FillColor = System.Drawing.Color.Transparent;
+            this.btnChamcong.Font = new System.Drawing.Font("Segoe UI Semibold", 11.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnChamcong.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(245)))), ((int)(((byte)(245)))), ((int)(((byte)(245)))));
+            this.btnChamcong.ImageAlign = System.Windows.Forms.HorizontalAlignment.Left;
+            this.btnChamcong.ImageOffset = new System.Drawing.Point(15, 0);
+            this.btnChamcong.ImageSize = new System.Drawing.Size(24, 24);
+            this.btnChamcong.Location = new System.Drawing.Point(10, 110);
+            this.btnChamcong.Name = "btnChamcong";
+            this.btnChamcong.Padding = new System.Windows.Forms.Padding(10, 0, 0, 0);
+            this.btnChamcong.Size = new System.Drawing.Size(260, 55);
+            this.btnChamcong.TabIndex = 3;
+            this.btnChamcong.Text = "Chấm công";
+            this.btnChamcong.TextAlign = System.Windows.Forms.HorizontalAlignment.Left;
+            this.btnChamcong.TextOffset = new System.Drawing.Point(15, 0);
+            this.btnChamcong.Click += new System.EventHandler(this.btnChamcong_Click);
             // 
             // btnCaLamForm
             // 
@@ -309,7 +281,7 @@
             this.btnCaLamForm.ImageAlign = System.Windows.Forms.HorizontalAlignment.Left;
             this.btnCaLamForm.ImageOffset = new System.Drawing.Point(15, 0);
             this.btnCaLamForm.ImageSize = new System.Drawing.Size(24, 24);
-            this.btnCaLamForm.Location = new System.Drawing.Point(10, 110);
+            this.btnCaLamForm.Location = new System.Drawing.Point(10, 55);
             this.btnCaLamForm.Name = "btnCaLamForm";
             this.btnCaLamForm.Padding = new System.Windows.Forms.Padding(10, 0, 0, 0);
             this.btnCaLamForm.Size = new System.Drawing.Size(260, 55);
@@ -334,7 +306,7 @@
             this.btnEmployee.ImageAlign = System.Windows.Forms.HorizontalAlignment.Left;
             this.btnEmployee.ImageOffset = new System.Drawing.Point(15, 0);
             this.btnEmployee.ImageSize = new System.Drawing.Size(24, 24);
-            this.btnEmployee.Location = new System.Drawing.Point(10, 55);
+            this.btnEmployee.Location = new System.Drawing.Point(10, 0);
             this.btnEmployee.Name = "btnEmployee";
             this.btnEmployee.Padding = new System.Windows.Forms.Padding(10, 0, 0, 0);
             this.btnEmployee.Size = new System.Drawing.Size(260, 55);
@@ -343,30 +315,6 @@
             this.btnEmployee.TextAlign = System.Windows.Forms.HorizontalAlignment.Left;
             this.btnEmployee.TextOffset = new System.Drawing.Point(15, 0);
             this.btnEmployee.Click += new System.EventHandler(this.btnEmployee_Click);
-            // 
-            // btnDashboard
-            // 
-            this.btnDashboard.BackColor = System.Drawing.Color.Transparent;
-            this.btnDashboard.BorderRadius = 10;
-            this.btnDashboard.DisabledState.BorderColor = System.Drawing.Color.DarkGray;
-            this.btnDashboard.DisabledState.CustomBorderColor = System.Drawing.Color.DarkGray;
-            this.btnDashboard.DisabledState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(169)))), ((int)(((byte)(169)))), ((int)(((byte)(169)))));
-            this.btnDashboard.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(141)))), ((int)(((byte)(141)))), ((int)(((byte)(141)))));
-            this.btnDashboard.Dock = System.Windows.Forms.DockStyle.Top;
-            this.btnDashboard.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(180)))), ((int)(((byte)(155)))), ((int)(((byte)(128)))));
-            this.btnDashboard.Font = new System.Drawing.Font("Segoe UI Semibold", 11.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnDashboard.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(245)))), ((int)(((byte)(245)))), ((int)(((byte)(245)))));
-            this.btnDashboard.ImageAlign = System.Windows.Forms.HorizontalAlignment.Left;
-            this.btnDashboard.ImageOffset = new System.Drawing.Point(15, 0);
-            this.btnDashboard.ImageSize = new System.Drawing.Size(24, 24);
-            this.btnDashboard.Location = new System.Drawing.Point(10, 0);
-            this.btnDashboard.Name = "btnDashboard";
-            this.btnDashboard.Padding = new System.Windows.Forms.Padding(10, 0, 0, 0);
-            this.btnDashboard.Size = new System.Drawing.Size(260, 55);
-            this.btnDashboard.TabIndex = 0;
-            this.btnDashboard.Text = "Tổng quan";
-            this.btnDashboard.TextAlign = System.Windows.Forms.HorizontalAlignment.Left;
-            this.btnDashboard.TextOffset = new System.Drawing.Point(15, 0);
             // 
             // pnlLogo
             // 
@@ -547,11 +495,9 @@
         private Guna.UI2.WinForms.Guna2HtmlLabel lblFormTitle;
         private Guna.UI2.WinForms.Guna2HtmlLabel lblShopName;
         private Guna.UI2.WinForms.Guna2PictureBox picLogo;
-        private Guna.UI2.WinForms.Guna2Button btnDashboard;
         private Guna.UI2.WinForms.Guna2Button btnLogout;
-        private Guna.UI2.WinForms.Guna2Button btnInventory;
         private Guna.UI2.WinForms.Guna2Button btnluong;
-        private Guna.UI2.WinForms.Guna2Button btnEmployees;
+        private Guna.UI2.WinForms.Guna2Button btnChamcong;
         private Guna.UI2.WinForms.Guna2Button btnCaLamForm;
         private Guna.UI2.WinForms.Guna2Button btnEmployee;
         private Guna.UI2.WinForms.Guna2HtmlLabel lblUserName;

@@ -14,6 +14,7 @@ namespace CoffeeShopManagementSystem.GUI.UCS
     public partial class UCNhanVien : UserControl
     {
         private EmployeeDAO employeeDAO;
+        
         private void UCNhanVien_Load(object sender, EventArgs e)
         {
             dgvEmployee.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
@@ -44,7 +45,7 @@ namespace CoffeeShopManagementSystem.GUI.UCS
             DateTime currentDate = DateTime.Now;
             String hireDateString = currentDate.ToString("yyyy-MM-dd");
             decimal salary = decimal.Parse(txtbasesa.Text);
-            if (employeeDAO.AddEmployee(txtfullname.Text, txtphone.Text, txtaddr.Text, txtpos.Text, salary, hireDateString))
+            if (employeeDAO.AddEmployee(txtfullname.Text, txtphone.Text, txtaddr.Text, txtpos.Text, salary, hireDateString,password.Text))
             {
                 MessageBox.Show("Thêm nhân viên thành công!", "Thông báo", MessageBoxButtons.OK, MessageBoxIcon.Information);
                 load_dataNhanVien();
@@ -68,6 +69,7 @@ namespace CoffeeShopManagementSystem.GUI.UCS
                 txtaddr.Text = row.Cells["Addr"].Value.ToString();
                 txtpos.Text = row.Cells["Pos"].Value.ToString();
                 txtbasesa.Text = row.Cells["BaseSalary"].Value.ToString();
+                password.Text = row.Cells["Password"].Value.ToString();
             } else
             {
                 refesh();
@@ -88,7 +90,7 @@ namespace CoffeeShopManagementSystem.GUI.UCS
             }
             int employeeId = int.Parse(lblid.Text);
             decimal salary = decimal.Parse(txtbasesa.Text);
-            if (employeeDAO.UpdateEmployee(employeeId, txtfullname.Text, txtphone.Text, txtaddr.Text, txtpos.Text, salary))
+            if (employeeDAO.UpdateEmployee(employeeId, txtfullname.Text, txtphone.Text, txtaddr.Text, txtpos.Text, salary,password.Text))
             {
                 MessageBox.Show("Cập nhật nhân viên thành công!", "Thông báo", MessageBoxButtons.OK, MessageBoxIcon.Information);
                 load_dataNhanVien();
@@ -132,6 +134,7 @@ namespace CoffeeShopManagementSystem.GUI.UCS
             txtaddr.Text = "";
             txtpos.Text = "";
             txtbasesa.Text = "";
+            password.Text = "";
         }
         public bool checkInput()
         {
@@ -145,6 +148,11 @@ namespace CoffeeShopManagementSystem.GUI.UCS
                 return true;
             }
             return false;
+
+        }
+
+        private void dgvEmployee_CellContentClick(object sender, DataGridViewCellEventArgs e)
+        {
 
         }
     }

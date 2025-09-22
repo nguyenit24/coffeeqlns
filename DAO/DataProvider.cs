@@ -17,9 +17,17 @@ namespace CoffeeShopManagementSystem.DAO
         {
             connectionSTR = $"Server=localhost;Database=coffeeqlns;User Id={Constant.UserName};Password={Constant.password}";
         }
+        public void Logout()
+        {
+            SqlConnection.ClearAllPools();
+
+            Constant.UserName = string.Empty;
+            Constant.password = string.Empty;
+        }
 
         public DataTable ExecuteQuery(string query, SqlParameter[] parameters = null)
         {
+     
             DataTable dt = new DataTable();
             try
             {
@@ -38,6 +46,9 @@ namespace CoffeeShopManagementSystem.DAO
             catch (Exception ex)
             {
                 MessageBox.Show($"{ex.Message}", "Database Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+            } finally
+            {
+                
             }
             return dt;
         }

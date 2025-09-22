@@ -28,7 +28,7 @@
         /// </summary>
         private void InitializeComponent()
         {
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle1 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle2 = new System.Windows.Forms.DataGridViewCellStyle();
             this.dtgCaLamViec = new System.Windows.Forms.DataGridView();
             this.guna2HtmlLabel1 = new Guna.UI2.WinForms.Guna2HtmlLabel();
             this.txtfindbynameemp = new System.Windows.Forms.TextBox();
@@ -55,14 +55,14 @@
             this.dtgCaLamViec.AllowUserToAddRows = false;
             this.dtgCaLamViec.AllowUserToDeleteRows = false;
             this.dtgCaLamViec.AutoSizeColumnsMode = System.Windows.Forms.DataGridViewAutoSizeColumnsMode.Fill;
-            dataGridViewCellStyle1.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle1.BackColor = System.Drawing.SystemColors.Control;
-            dataGridViewCellStyle1.Font = new System.Drawing.Font("Microsoft Sans Serif", 7.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            dataGridViewCellStyle1.ForeColor = System.Drawing.SystemColors.WindowText;
-            dataGridViewCellStyle1.SelectionBackColor = System.Drawing.SystemColors.Highlight;
-            dataGridViewCellStyle1.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
-            dataGridViewCellStyle1.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
-            this.dtgCaLamViec.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle1;
+            dataGridViewCellStyle2.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle2.BackColor = System.Drawing.SystemColors.Control;
+            dataGridViewCellStyle2.Font = new System.Drawing.Font("Microsoft Sans Serif", 7.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            dataGridViewCellStyle2.ForeColor = System.Drawing.SystemColors.WindowText;
+            dataGridViewCellStyle2.SelectionBackColor = System.Drawing.SystemColors.Highlight;
+            dataGridViewCellStyle2.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
+            dataGridViewCellStyle2.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
+            this.dtgCaLamViec.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle2;
             this.dtgCaLamViec.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
             this.dtgCaLamViec.Location = new System.Drawing.Point(19, 56);
             this.dtgCaLamViec.Name = "dtgCaLamViec";
@@ -85,7 +85,7 @@
             // 
             // txtfindbynameemp
             // 
-            this.txtfindbynameemp.Location = new System.Drawing.Point(819, 23);
+            this.txtfindbynameemp.Location = new System.Drawing.Point(819, 20);
             this.txtfindbynameemp.Name = "txtfindbynameemp";
             this.txtfindbynameemp.Size = new System.Drawing.Size(275, 22);
             this.txtfindbynameemp.TabIndex = 3;
@@ -112,7 +112,7 @@
             // 
             // txtdate
             // 
-            this.txtdate.Location = new System.Drawing.Point(316, 453);
+            this.txtdate.Location = new System.Drawing.Point(316, 449);
             this.txtdate.Name = "txtdate";
             this.txtdate.Size = new System.Drawing.Size(222, 22);
             this.txtdate.TabIndex = 10;
@@ -140,7 +140,7 @@
             // cbcalam
             // 
             this.cbcalam.FormattingEnabled = true;
-            this.cbcalam.Location = new System.Drawing.Point(566, 451);
+            this.cbcalam.Location = new System.Drawing.Point(566, 449);
             this.cbcalam.Name = "cbcalam";
             this.cbcalam.Size = new System.Drawing.Size(183, 24);
             this.cbcalam.TabIndex = 9;
@@ -158,7 +158,7 @@
             // 
             // txttg
             // 
-            this.txttg.Location = new System.Drawing.Point(783, 451);
+            this.txttg.Location = new System.Drawing.Point(774, 449);
             this.txttg.Name = "txttg";
             this.txttg.ReadOnly = true;
             this.txttg.Size = new System.Drawing.Size(295, 22);
@@ -186,7 +186,7 @@
             // 
             // delete
             // 
-            this.delete.Location = new System.Drawing.Point(944, 508);
+            this.delete.Location = new System.Drawing.Point(939, 508);
             this.delete.Name = "delete";
             this.delete.Size = new System.Drawing.Size(150, 37);
             this.delete.TabIndex = 11;
@@ -222,7 +222,7 @@
             // 
             this.guna2HtmlLabel2.BackColor = System.Drawing.Color.Transparent;
             this.guna2HtmlLabel2.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.guna2HtmlLabel2.Location = new System.Drawing.Point(566, 23);
+            this.guna2HtmlLabel2.Location = new System.Drawing.Point(566, 17);
             this.guna2HtmlLabel2.Name = "guna2HtmlLabel2";
             this.guna2HtmlLabel2.Size = new System.Drawing.Size(247, 27);
             this.guna2HtmlLabel2.TabIndex = 1;

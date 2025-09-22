@@ -71,5 +71,11 @@ namespace QuanLyTruongHoc.DAO
             string query = "SELECT * FROM Shift";
             return dataProvider.ExecuteQuery(query);
         }
+        public DataTable MyShiftAssignment()
+        {
+            string query = "SELECT * FROM vw_MyShiftAssignment";
+            return dataProvider.ExecuteQuery(query);
+        }
+
     }
 }

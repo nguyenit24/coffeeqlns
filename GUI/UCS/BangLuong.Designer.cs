@@ -63,7 +63,7 @@
             // 
             // txtEmployeeName
             // 
-            this.txtEmployeeName.Location = new System.Drawing.Point(133, 61);
+            this.txtEmployeeName.Location = new System.Drawing.Point(146, 63);
             this.txtEmployeeName.Name = "txtEmployeeName";
             this.txtEmployeeName.Size = new System.Drawing.Size(226, 22);
             this.txtEmployeeName.TabIndex = 2;
@@ -82,7 +82,7 @@
             // 
             this.label3.AutoSize = true;
             this.label3.Font = new System.Drawing.Font("Microsoft Sans Serif", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label3.Location = new System.Drawing.Point(365, 61);
+            this.label3.Location = new System.Drawing.Point(374, 63);
             this.label3.Name = "label3";
             this.label3.Size = new System.Drawing.Size(60, 20);
             this.label3.TabIndex = 3;
@@ -91,14 +91,14 @@
             // cbMonth
             // 
             this.cbMonth.FormattingEnabled = true;
-            this.cbMonth.Location = new System.Drawing.Point(438, 59);
+            this.cbMonth.Location = new System.Drawing.Point(440, 63);
             this.cbMonth.Name = "cbMonth";
             this.cbMonth.Size = new System.Drawing.Size(98, 24);
             this.cbMonth.TabIndex = 4;
             // 
             // txtyear
             // 
-            this.txtyear.Location = new System.Drawing.Point(622, 61);
+            this.txtyear.Location = new System.Drawing.Point(628, 63);
             this.txtyear.Name = "txtyear";
             this.txtyear.Size = new System.Drawing.Size(107, 22);
             this.txtyear.TabIndex = 2;
@@ -107,7 +107,7 @@
             // 
             this.label4.AutoSize = true;
             this.label4.Font = new System.Drawing.Font("Microsoft Sans Serif", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label4.Location = new System.Drawing.Point(556, 61);
+            this.label4.Location = new System.Drawing.Point(556, 63);
             this.label4.Name = "label4";
             this.label4.Size = new System.Drawing.Size(47, 20);
             this.label4.TabIndex = 3;

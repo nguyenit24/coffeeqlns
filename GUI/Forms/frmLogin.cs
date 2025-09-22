@@ -11,11 +11,13 @@ using System.Windows.Forms;
 using CoffeeShopManagementSystem;
 using CoffeeShopManagementSystem.DAO;
 
+
 namespace CoffeeShopManagementSystem
 {
     public partial class frmLogin : Form
     {
-
+        private LoginDAO loginDAO = new LoginDAO();
+        private DataProvider dataProvider = new DataProvider();
         public frmLogin()
         {
             InitializeComponent();
@@ -48,28 +50,67 @@ namespace CoffeeShopManagementSystem
 
         private void guna2Button1_Click(object sender, EventArgs e)
         {
-            Constant.UserName = txtUserName.Text;
-            Constant.password = txtPW.Text;
-            string connectionSTR = $"Server=localhost;Database=coffeeqlns;User Id={Constant.UserName};Password={Constant.password}";
             try
             {
-                //MessageBox.Show(connectionSTR);
-                using (var con = new System.Data.SqlClient.SqlConnection(connectionSTR))
+               string role = loginDAO.Login(txtUserName.Text, txtPW.Text);
+                if(role != "")
                 {
-                    con.Open();
-                    if (con.State == ConnectionState.Open)
+                    if(role == "Invalid")
                     {
-                        MessageBox.Show("Đăng nhập thành công!", "Thông báo", MessageBoxButtons.OK, MessageBoxIcon.Information);
-                        this.Hide();
-                        frmmain main = new frmmain();
-                        main.ShowDialog();
-                        this.Close();
-                    }
-                    else
+                       lblError.Text = "Sai tên đăng nhập hoặc mật khẩu!";
+                          lblError.Visible = true;
+                    } else
                     {
-                        lblError.Visible = true;
+                        
+                        if (role == "HRManager")
+                        {
+                            string connectionSTR = $"Server=localhost;Database=coffeeqlns;User Id={txtUserName.Text};Password={txtPW.Text}";
+                            try
+                            {
+                                using (var con = new System.Data.SqlClient.SqlConnection(connectionSTR))
+                                {
+                                    con.Open();
+                                    if (con.State == ConnectionState.Open)
+                                    {
+                                        this.Hide();
+                                        MessageBox.Show("Đăng nhập thành công!", "Thông báo", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                                        Constant.UserName = txtUserName.Text;
+                                        Constant.password = txtPW.Text;
+                                        frmmain frmmain = new frmmain(role, txtUserName.Text);
+                                        frmmain.ShowDialog();
+                                        this.Close();
+                                    } else
+                                    {
+                                        lblError.Text = "Kết nối thất bại!";
+                                        lblError.Visible = true;
+                                    }
+                                }
+                            }
+                            catch (Exception ex)
+                            {
+                                lblError.Text = ex.Message;
+                                lblError.Visible = true;
+                            }
+                           
+                        } 
+                         else if(role == "EmployeeRole")
+                        {
+                            this.Hide();
+                            Constant.UserName = txtUserName.Text;
+                            Constant.password = txtPW.Text;
+                            frmmain frmmain = new frmmain(role, txtUserName.Text);
+                            frmmain.ShowDialog();
+
+                            this.Close();
+                        }
+                      
+
                     }
-                }
+                } else                 
+                {
+                    lblError.Text = "Lỗi hệ thống!";
+                    lblError.Visible = true;
+                    }
             }
             catch (Exception ex)
             {
@@ -82,6 +123,7 @@ namespace CoffeeShopManagementSystem
         private void guna2CircleButtonCloseLogin_Click(object sender, EventArgs e)
         {
             Application.Exit();
+            dataProvider.Logout();
         }
 
         private void txtPW_TextChanged(object sender, EventArgs e)
@@ -93,6 +135,11 @@ namespace CoffeeShopManagementSystem
         }
 
         private void pnlMainScreen_Paint_1(object sender, PaintEventArgs e)
+        {
+
+        }
+
+        private void frmLogin_Load(object sender, EventArgs e)
         {
 
         }

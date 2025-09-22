@@ -57,9 +57,15 @@
     <Compile Include="DAO\Attendance.cs" />
     <Compile Include="DAO\DataProvider.cs" />
     <Compile Include="DAO\EmployeeDAO.cs" />
+    <Compile Include="DAO\LoginDao.cs" />
     <Compile Include="DAO\Payroll.cs" />
     <Compile Include="DAO\ShiftAssignment.cs" />
-    <Compile Include="DTO\NguoiDung.cs" />
+    <Compile Include="GUI\Forms\EmpployeeForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GUI\Forms\EmpployeeForm.Designer.cs">
+      <DependentUpon>EmpployeeForm.cs</DependentUpon>
+    </Compile>
     <Compile Include="GUI\Forms\frmmain.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -96,8 +102,17 @@
     <Compile Include="GUI\UCS\UCNhanVien.Designer.cs">
       <DependentUpon>UCNhanVien.cs</DependentUpon>
     </Compile>
+    <Compile Include="GUI\UCS\MyInfoEmployee.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="GUI\UCS\MyInfoEmployee.Designer.cs">
+      <DependentUpon>MyInfoEmployee.cs</DependentUpon>
+    </Compile>
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
+    <EmbeddedResource Include="GUI\Forms\EmpployeeForm.resx">
+      <DependentUpon>EmpployeeForm.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="GUI\Forms\frmmain.resx">
       <DependentUpon>frmmain.cs</DependentUpon>
     </EmbeddedResource>
@@ -115,6 +130,9 @@
     </EmbeddedResource>
     <EmbeddedResource Include="GUI\UCS\UCNhanVien.resx">
       <DependentUpon>UCNhanVien.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI\UCS\MyInfoEmployee.resx">
+      <DependentUpon>MyInfoEmployee.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Properties\Resources.resx">
       <Generator>ResXFileCodeGenerator</Generator>

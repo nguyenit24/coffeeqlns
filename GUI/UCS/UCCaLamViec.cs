@@ -158,7 +158,25 @@ namespace QuanLyTruongHoc.GUI.UCS
 
         private void delete_Click(object sender, EventArgs e)
         {
-
+            if(lblid.Text == "")
+            {
+                MessageBox.Show("Vui lòng chọn phân công cần xóa", "Lỗi", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                ResetValues();
+                return;
+            }
+            int assignmentId = int.Parse(txtid.Text);
+            if (MessageBox.Show("Bạn có chắc chắn muốn xóa phân công này không?", "Xác nhận", MessageBoxButtons.YesNo, MessageBoxIcon.Question) == DialogResult.Yes)
+            {
+                if (shiftAssignment.XoaPhanCong(assignmentId) > 0)
+                {
+                    MessageBox.Show("Xóa phân công thành công", "Thông báo", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                    load_dataCaLamViec();
+                }
+                else
+                {
+                    MessageBox.Show("Xóa phân công thất bại", "Lỗi", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                }
+            }
         }
 
         private void dtgCaLamViec_CellContentClick(object sender, DataGridViewCellEventArgs e)
